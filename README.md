@@ -1,0 +1,2 @@
+# no-stupid-questions
+
